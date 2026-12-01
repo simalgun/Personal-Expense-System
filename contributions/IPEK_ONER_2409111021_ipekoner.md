@@ -1,4 +1,4 @@
-# Contribution: İpek Öner (2409111021, @ipekoner)
+# Contribution: İpek Öner (2409111021, @ipekonerr)
 
 ## My part: `database.py`
 
